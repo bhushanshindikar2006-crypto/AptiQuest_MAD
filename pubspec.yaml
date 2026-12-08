@@ -1,0 +1,58 @@
+name: aptiquest
+description: A comprehensive aptitude preparation app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+
+  # Google Sign In
+  google_sign_in: ^6.2.1
+  google_sign_in_web: ^0.12.4
+
+  # Utilities
+  provider: ^6.1.1
+  shared_preferences: ^2.2.3
+
+  # CSV & File Picker for Faculty Upload
+  csv: ^6.0.0
+  file_picker: ^8.0.7
+
+  # UI
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/image/
+    - assets/questions/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700

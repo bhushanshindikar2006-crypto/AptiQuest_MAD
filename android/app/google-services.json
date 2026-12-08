@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "425456380915",
+    "project_id": "aptiquest-999df",
+    "storage_bucket": "aptiquest-999df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425456380915:android:fe8ebddc764d3784668086",
+        "android_client_info": {
+          "package_name": "com.example.aptiquests"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdNbmPT55HWLGe-Jl8hhUL91BisCgGcT0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

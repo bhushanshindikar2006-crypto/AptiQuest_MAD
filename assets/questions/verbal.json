@@ -1,0 +1,6 @@
+{
+  "category": "Verbal Ability",
+  "version": "1.0",
+  "description": "Questions loaded from question_bank.dart. This file is a placeholder for future JSON-based question loading.",
+  "questions": []
+}

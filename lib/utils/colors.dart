@@ -1,0 +1,33 @@
+import 'package:flutter/material.dart';
+
+class AppColors {
+  // Primary Colors
+  static const Color primaryBlue = Color(0xFF1E3A8A);
+  static const Color primaryDarkBlue = Color(0xFF152C5E);
+  static const Color accentOrange = Color(0xFFF59E0B);
+
+  // Secondary Colors
+  static const Color successGreen = Color(0xFF10B981);
+  static const Color errorRed = Color(0xFFEF4444);
+  static const Color warningYellow = Color(0xFFFBBF24);
+  static const Color infoBlue = Color(0xFF3B82F6);
+
+  // Neutral Colors
+  static const Color backgroundLight = Color(0xFFF9FAFB);
+  static const Color backgroundDark = Color(0xFF111827);
+  static const Color surfaceLight = Color(0xFFFFFFFF);
+  static const Color surfaceDark = Color(0xFF1F2937);
+
+  // Text Colors
+  static const Color textPrimaryLight = Color(0xFF111827);
+  static const Color textSecondaryLight = Color(0xFF6B7280);
+  static const Color textPrimaryDark = Color(0xFFF9FAFB);
+  static const Color textSecondaryDark = Color(0xFF9CA3AF);
+
+  // Gradient
+  static const LinearGradient primaryGradient = LinearGradient(
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+    colors: [primaryBlue, Color(0xFF2563EB)],
+  );
+}
